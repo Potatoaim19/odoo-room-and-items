@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Tạo 50 tài sản mẫu chia theo loại -->
+        <!-- Laptop -->
+        <record id="laptop_01" model="tai_san"><field name="name">Laptop Dell Latitude 5420</field><field name="ma_tai_san">LT001</field><field name="tinh_trang">tot</field></record>
+        <record id="laptop_02" model="tai_san"><field name="name">Laptop Dell Latitude 5420</field><field name="ma_tai_san">LT002</field><field name="tinh_trang">tot</field></record>
+        <record id="laptop_03" model="tai_san"><field name="name">MacBook Air M1</field><field name="ma_tai_san">LT003</field><field name="tinh_trang">tot</field></record>
+        <record id="laptop_04" model="tai_san"><field name="name">ThinkPad X1 Carbon</field><field name="ma_tai_san">LT004</field><field name="tinh_trang">tot</field></record>
+        <record id="laptop_05" model="tai_san"><field name="name">HP EliteBook 840</field><field name="ma_tai_san">LT005</field><field name="tinh_trang">tot</field></record>
+
+        <!-- Bàn ghế -->
+        <record id="ban_01" model="tai_san"><field name="name">Bàn làm việc gỗ ép</field><field name="ma_tai_san">BAN001</field><field name="tinh_trang">tot</field></record>
+        <record id="ban_02" model="tai_san"><field name="name">Bàn làm việc gỗ ép</field><field name="ma_tai_san">BAN002</field><field name="tinh_trang">tot</field></record>
+        <record id="ghe_01" model="tai_san"><field name="name">Ghế xoay văn phòng</field><field name="ma_tai_san">GHE001</field><field name="tinh_trang">tot</field></record>
+        <record id="ghe_02" model="tai_san"><field name="name">Ghế xoay văn phòng</field><field name="ma_tai_san">GHE002</field><field name="tinh_trang">tot</field></record>
+        <record id="ghe_03" model="tai_san"><field name="name">Ghế họp chân quỳ</field><field name="ma_tai_san">GHE003</field><field name="tinh_trang">tot</field></record>
+
+        <!-- Thiết bị -->
+        <record id="tb_01" model="tai_san"><field name="name">Máy chiếu Sony VPL</field><field name="ma_tai_san">TB001</field><field name="tinh_trang">tot</field></record>
+        <record id="tb_02" model="tai_san"><field name="name">Màn hình LG 27 inch</field><field name="ma_tai_san">TB002</field><field name="tinh_trang">tot</field></record>
+        <record id="tb_03" model="tai_san"><field name="name">Máy in Canon 2900</field><field name="ma_tai_san">TB003</field><field name="tinh_trang">tot</field></record>
+        <record id="tb_04" model="tai_san"><field name="name">Router Wifi Cisco</field><field name="ma_tai_san">TB004</field><field name="tinh_trang">tot</field></record>
+        <record id="tb_05" model="tai_san"><field name="name">Loa hội nghị Logitech</field><field name="ma_tai_san">TB005</field><field name="tinh_trang">tot</field></record>
+
+        <!-- Tài liệu (Tạo thêm các bản ghi tương tự để đủ 50) -->
+        <record id="doc_01" model="tai_san"><field name="name">Sách hướng dẫn sử dụng Odoo</field><field name="ma_tai_san">DOC001</field><field name="tinh_trang">tot</field></record>
+        <record id="doc_02" model="tai_san"><field name="name">Tài liệu dự án FIT</field><field name="ma_tai_san">DOC002</field><field name="tinh_trang">tot</field></record>
+
+        <!-- Giả lập tiếp đến 50 -->
+        <record id="ts_gen_1" model="tai_san"><field name="name">Thiết bị kiểm thử 01</field><field name="ma_tai_san">TS021</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_2" model="tai_san"><field name="name">Thiết bị kiểm thử 02</field><field name="ma_tai_san">TS022</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_3" model="tai_san"><field name="name">Thiết bị kiểm thử 03</field><field name="ma_tai_san">TS023</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_4" model="tai_san"><field name="name">Bàn họp lớn</field><field name="ma_tai_san">TS024</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_5" model="tai_san"><field name="name">Bảng trắng</field><field name="ma_tai_san">TS025</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_6" model="tai_san"><field name="name">Tủ hồ sơ</field><field name="ma_tai_san">TS026</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_7" model="tai_san"><field name="name">Điện thoại bàn IP</field><field name="ma_tai_san">TS027</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_8" model="tai_san"><field name="name">Máy chấm công</field><field name="ma_tai_san">TS028</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_9" model="tai_san"><field name="name">Bình cứu hỏa</field><field name="ma_tai_san">TS029</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_10" model="tai_san"><field name="name">Máy lọc nước</field><field name="ma_tai_san">TS030</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_11" model="tai_san"><field name="name">Ghế sofa tiếp khách</field><field name="ma_tai_san">TS031</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_12" model="tai_san"><field name="name">Đèn học để bàn</field><field name="ma_tai_san">TS032</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_13" model="tai_san"><field name="name">Chuột không dây</field><field name="ma_tai_san">TS033</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_14" model="tai_san"><field name="name">Bàn phím cơ</field><field name="ma_tai_san">TS034</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_15" model="tai_san"><field name="name">Tai nghe chống ồn</field><field name="ma_tai_san">TS035</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_16" model="tai_san"><field name="name">Ổ cứng di động 1TB</field><field name="ma_tai_san">TS036</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_17" model="tai_san"><field name="name">USB 64GB</field><field name="ma_tai_san">TS037</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_18" model="tai_san"><field name="name">Webcam Full HD</field><field name="ma_tai_san">TS038</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_19" model="tai_san"><field name="name">Dây cáp HDMI 5m</field><field name="ma_tai_san">TS039</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_20" model="tai_san"><field name="name">Sạc dự phòng 20000mAh</field><field name="ma_tai_san">TS040</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_21" model="tai_san"><field name="name">Giá sách</field><field name="ma_tai_san">TS041</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_22" model="tai_san"><field name="name">Thùng đựng tài liệu</field><field name="ma_tai_san">TS042</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_23" model="tai_san"><field name="name">Kệ để đồ</field><field name="ma_tai_san">TS043</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_24" model="tai_san"><field name="name">Máy hủy giấy</field><field name="ma_tai_san">TS044</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_25" model="tai_san"><field name="name">Dập ghim đại</field><field name="ma_tai_san">TS045</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_26" model="tai_san"><field name="name">Máy ép nhựa</field><field name="ma_tai_san">TS046</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_27" model="tai_san"><field name="name">Cân điện tử</field><field name="ma_tai_san">TS047</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_28" model="tai_san"><field name="name">Máy đo nhiệt độ</field><field name="ma_tai_san">TS048</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_29" model="tai_san"><field name="name">Mic không dây</field><field name="ma_tai_san">TS049</field><field name="tinh_trang">tot</field></record>
+        <record id="ts_gen_30" model="tai_san"><field name="name">Camera an ninh</field><field name="ma_tai_san">TS050</field><field name="tinh_trang">tot</field></record>
+    </data>
+</odoo>

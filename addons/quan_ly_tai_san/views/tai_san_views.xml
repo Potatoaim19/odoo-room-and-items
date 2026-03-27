@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Kế thừa Nhân viên để hiển thị lịch sử chi tiết -->
+    <record id="view_nhan_vien_form_inherit_tai_san" model="ir.ui.view">
+        <field name="name">nhan_vien.form.inherit.tai_san</field>
+        <field name="model">nhan_vien</field>
+        <field name="inherit_id" ref="nhan_su.view_nhan_vien_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_open_tai_san_list" type="object" class="oe_stat_button" icon="fa-laptop">
+                    <field name="tai_san_count" widget="statinfo" string="Tài sản mượn"/>
+                </button>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Lịch sử Tài sản &amp; Phòng họp">
+                    <field name="giao_tai_san_ids" readonly="1">
+                        <tree decoration-danger="muc_do_ton_hao in ('2','3')" decoration-info="tinh_trang == 'dang_giao'">
+                            <field name="tai_san_id"/>
+                            <field name="phong_hop_id" string="Tại phòng"/>
+                            <field name="ngay_giao" string="Ngày mượn"/>
+                            <field name="ngay_tra_thuc_te" string="Ngày trả thực tế"/>
+                            <field name="muc_do_ton_hao" string="Tình trạng trả"/>
+                            <field name="chi_tiet_hu_hai" string="Ghi chú báo cáo"/>
+                            <field name="tinh_trang" widget="badge"/>
+                        </tree>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- View Tài sản gốc kèm Tab Lịch sử -->
+    <record id="view_tai_san_form" model="ir.ui.view">
+        <field name="name">tai_san.form</field>
+        <field name="model">tai_san</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="ma_tai_san"/>
+                            <field name="loai"/>
+                        </group>
+                        <group>
+                            <field name="tinh_trang"/>
+                            <field name="phong_hop_id"/>
+                            <field name="nhan_vien_phu_trach_id" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Lịch sử sử dụng">
+                            <field name="giao_tai_san_ids" readonly="1">
+                                <tree>
+                                    <field name="nhan_vien_id" string="Người mượn"/>
+                                    <field name="ngay_giao"/>
+                                    <field name="ngay_tra_thuc_te"/>
+                                    <field name="muc_do_ton_hao"/>
+                                    <field name="chi_tiet_hu_hai"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_tai_san" model="ir.actions.act_window">
+        <field name="name">Danh mục Tài sản</field>
+        <field name="res_model">tai_san</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

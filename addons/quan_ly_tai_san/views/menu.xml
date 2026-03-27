@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_tai_san_root"
+              name="Quản lý tài sản"
+              web_icon="quan_ly_tai_san,static/description/icon.png"
+              sequence="10"/>
+
+    <menuitem id="menu_tai_san_main_category"
+              name="Nghiệp vụ"
+              parent="menu_tai_san_root"
+              sequence="10"/>
+
+    <menuitem id="menu_tai_san_list"
+              name="Tài sản"
+              parent="menu_tai_san_main_category"
+              action="action_tai_san"
+              sequence="10"/>
+
+    <!-- Action đã được đổi tên để khớp với View mới: action_phieu_muon_tai_san -->
+    <menuitem id="menu_giao_tai_san"
+              name="Cấp phát &amp; Mượn đồ"
+              parent="menu_tai_san_main_category"
+              action="action_phieu_muon_tai_san"
+              sequence="20"/>
+
+    <menuitem id="menu_tai_san_report"
+              name="Báo cáo"
+              parent="menu_tai_san_root"
+              sequence="20"/>
+
+    <menuitem id="menu_tai_san_config"
+              name="Cấu hình"
+              parent="menu_tai_san_root"
+              sequence="100"
+              groups="base.group_system"/>
+</odoo>

@@ -1,35 +1,18 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "nhan_su",
-
-    'summary': """
-        Short (1 phrase/line) summary of the module's purpose, used as
-        subtitle on modules listing or apps.openerp.com""",
-
-    'description': """
-        Long description of module's purpose
-    """,
-
-    'author': "My Company",
-    'website': "http://www.yourcompany.com",
-
-    # Categories can be used to filter modules in modules listing
-    # Check https://github.com/odoo/odoo/blob/15.0/odoo/addons/base/data/ir_module_category_data.xml
-    # for the full list
-    'category': 'Uncategorized',
-    'version': '0.1',
-
-    # any module necessary for this one to work correctly
+    'name': 'Nhân sự',
+    'version': '1.0',
+    'summary': 'Quản lý nhân sự cơ bản',
+    'category': 'Human Resources',
+    'author': 'FIT DNU',
     'depends': ['base'],
-
-    # always loaded
     'data': [
         'security/ir.model.access.csv',
         'views/nhan_vien.xml',
         'views/menu.xml',
+        'demo/nhan_su_demo.xml', # Chuyển lên đây để nạp ngay
     ],
-    # only loaded in demonstration mode
-    'demo': [
-        'demo/demo.xml',
-    ],
+    'application': True,
+    'installable': True,
+    'license': 'LGPL-3',
 }

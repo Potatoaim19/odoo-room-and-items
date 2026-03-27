@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_nhan_vien_form_inherit_phong_hop" model="ir.ui.view">
+        <field name="name">nhan_vien.form.inherit.phong_hop</field>
+        <field name="model">nhan_vien</field>
+        <field name="inherit_id" ref="nhan_su.view_nhan_vien_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_dat_phong_nhanh" string="Đặt phòng họp" type="object" class="btn-primary"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

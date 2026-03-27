@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_lich_dat_phong_tree" model="ir.ui.view">
+        <field name="name">lich_dat_phong.tree</field>
+        <field name="model">lich_dat_phong</field>
+        <field name="arch" type="xml">
+            <tree decoration-info="tinh_trang == 'dang_dung'" decoration-success="tinh_trang == 'hoan_tat'">
+                <field name="name"/>
+                <field name="phong_hop_id"/>
+                <field name="nguoi_dat_id"/>
+                <field name="thoi_gian_bat_dau"/>
+                <field name="thoi_gian_ket_thuc"/>
+                <field name="tinh_trang" widget="badge"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_lich_dat_phong_form" model="ir.ui.view">
+        <field name="name">lich_dat_phong.form</field>
+        <field name="model">lich_dat_phong</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_bao_cao_tra_phong" string="Báo cáo trả phòng" type="object" class="btn-warning" attrs="{'invisible': [('tinh_trang', '!=', 'dang_dung')]}"/>
+                    <button name="action_xac_nhan_tra_phong" string="Xác nhận hoàn tất" type="object" class="btn-success" attrs="{'invisible': [('tinh_trang', '!=', 'cho_duyet')]}"/>
+                    <field name="tinh_trang" widget="statusbar" statusbar_visible="dang_dung,cho_duyet,hoan_tat"/>
+                </header>
+                <sheet>
+                    <field name="id" invisible="1"/>
+                    <group>
+                        <group string="Thông tin đặt">
+                            <field name="name" attrs="{'readonly': [('tinh_trang', '!=', 'dang_dung')]}"/>
+                            <field name="phong_hop_id" attrs="{'readonly': [('tinh_trang', '!=', 'dang_dung')]}"/>
+                            <field name="nguoi_dat_id" readonly="1"/>
+                        </group>
+                        <group string="Thời gian">
+                            <field name="thoi_gian_bat_dau" attrs="{'readonly': [('tinh_trang', '!=', 'dang_dung')]}"/>
+                            <field name="thoi_gian_ket_thuc" attrs="{'readonly': [('tinh_trang', '!=', 'dang_dung')]}"/>
+                            <field name="ngay_tra_thuc_te" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Báo cáo hư hại">
+                        <field name="muc_do_hu_hai_phong" attrs="{'invisible': [('tinh_trang', '==', 'dang_dung')], 'required': [('tinh_trang', '==', 'cho_duyet')]}"/>
+                        <field name="ghi_chu_hu_hai" attrs="{'invisible': [('tinh_trang', '==', 'dang_dung')], 'required': [('tinh_trang', '==', 'cho_duyet')]}"/>
+                    </group>
+                    <footer>
+                        <button string="Lưu và Đóng" special="save" class="oe_highlight"/>
+                        <button string="Hủy" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

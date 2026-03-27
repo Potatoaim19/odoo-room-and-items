@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- View danh sách Phiếu mượn -->
+    <record id="view_phieu_muon_tai_san_tree" model="ir.ui.view">
+        <field name="name">phieu_muon_tai_san.tree</field>
+        <field name="model">phieu_muon_tai_san</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="nhan_vien_id"/>
+                <field name="phong_hop_id"/>
+                <field name="ngay_muon"/>
+                <field name="thoi_gian_tra_du_kien"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- View Form Phiếu mượn tập trung -->
+    <record id="view_phieu_muon_tai_san_form" model="ir.ui.view">
+        <field name="name">phieu_muon_tai_san.form</field>
+        <field name="model">phieu_muon_tai_san</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="nhan_vien_id"/>
+                            <field name="phong_hop_id"/>
+                        </group>
+                        <group>
+                            <field name="ngay_muon"/>
+                            <field name="thoi_gian_tra_du_kien"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Danh sách đồ đạc mượn">
+                            <field name="line_ids">
+                                <tree editable="bottom">
+                                    <field name="tai_san_id" domain="[('tinh_trang', '=', 'tot')]"/>
+                                    <field name="tinh_trang" widget="badge" decoration-info="tinh_trang == 'dang_giao'" decoration-success="tinh_trang == 'da_tra'"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action chính cho Menu "Cấp phát & Mượn đồ" -->
+    <record id="action_phieu_muon_tai_san" model="ir.actions.act_window">
+        <field name="name">Phiếu mượn tài sản</field>
+        <field name="res_model">phieu_muon_tai_san</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Các View mở rộng Nhân viên và Popup trả nhanh giữ nguyên logic -->
+    <record id="view_nhan_vien_form_inherit_tai_san_v2" model="ir.ui.view">
+        <field name="name">nhan_vien.form.inherit.tai_san.v2</field>
+        <field name="model">nhan_vien</field>
+        <field name="inherit_id" ref="quan_ly_tai_san.view_nhan_vien_form_inherit_tai_san"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='giao_tai_san_ids']/tree" position="inside">
+                <button name="action_mo_popup_tra_nhanh" string="Trả đồ" type="object" icon="fa-reply" class="btn-warning" attrs="{'invisible': [('tinh_trang', '!=', 'dang_giao')]}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_giao_tai_san_form_tra_nhanh" model="ir.ui.view">
+        <field name="name">giao_tai_san.form.tra_nhanh</field>
+        <field name="model">giao_tai_san</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="tai_san_id" readonly="1"/>
+                        <field name="muc_do_ton_hao" required="1"/>
+                        <field name="chi_tiet_hu_hai" required="1"/>
+                    </group>
+                    <footer>
+                        <button name="action_bao_cao_tra_do" string="Xác nhận trả" type="object" class="oe_highlight"/>
+                        <button string="Đóng" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Tạo 20 nhân viên mẫu -->
+        <record id="nhan_vien_01" model="nhan_vien">
+            <field name="ma_dinh_danh">NV001</field>
+            <field name="email">nguyen.van.a@example.com</field>
+            <field name="so_dien_thoai">0901234501</field>
+            <field name="que_quan">Hà Nội</field>
+            <field name="luong_co_ban">12000000</field>
+        </record>
+        <record id="nhan_vien_02" model="nhan_vien">
+            <field name="ma_dinh_danh">NV002</field>
+            <field name="email">tran.thi.b@example.com</field>
+            <field name="so_dien_thoai">0901234502</field>
+            <field name="que_quan">Đà Nẵng</field>
+            <field name="luong_co_ban">11000000</field>
+        </record>
+        <!-- Thêm vòng lặp tạo nhanh dữ liệu giả lập cho đến NV020 -->
+        <record id="nhan_vien_03" model="nhan_vien"><field name="ma_dinh_danh">NV003</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_04" model="nhan_vien"><field name="ma_dinh_danh">NV004</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_05" model="nhan_vien"><field name="ma_dinh_danh">NV005</field><field name="luong_co_ban">10500000</field></record>
+        <record id="nhan_vien_06" model="nhan_vien"><field name="ma_dinh_danh">NV006</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_07" model="nhan_vien"><field name="ma_dinh_danh">NV007</field><field name="luong_co_ban">13000000</field></record>
+        <record id="nhan_vien_08" model="nhan_vien"><field name="ma_dinh_danh">NV008</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_09" model="nhan_vien"><field name="ma_dinh_danh">NV009</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_10" model="nhan_vien"><field name="ma_dinh_danh">NV010</field><field name="luong_co_ban">15000000</field></record>
+        <record id="nhan_vien_11" model="nhan_vien"><field name="ma_dinh_danh">NV011</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_12" model="nhan_vien"><field name="ma_dinh_danh">NV012</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_13" model="nhan_vien"><field name="ma_dinh_danh">NV013</field><field name="luong_co_ban">12500000</field></record>
+        <record id="nhan_vien_14" model="nhan_vien"><field name="ma_dinh_danh">NV014</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_15" model="nhan_vien"><field name="ma_dinh_danh">NV015</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_16" model="nhan_vien"><field name="ma_dinh_danh">NV016</field><field name="luong_co_ban">11000000</field></record>
+        <record id="nhan_vien_17" model="nhan_vien"><field name="ma_dinh_danh">NV017</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_18" model="nhan_vien"><field name="ma_dinh_danh">NV018</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_19" model="nhan_vien"><field name="ma_dinh_danh">NV019</field><field name="luong_co_ban">10000000</field></record>
+        <record id="nhan_vien_20" model="nhan_vien"><field name="ma_dinh_danh">NV020</field><field name="luong_co_ban">20000000</field></record>
+    </data>
+</odoo>

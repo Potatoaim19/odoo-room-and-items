@@ -3,7 +3,15 @@
 import csv
 import codecs
 import io
-
+import collections
+if not hasattr(collections, 'MutableMapping'):
+    import collections.abc
+    collections.MutableMapping = collections.abc.MutableMapping
+    collections.Mapping = collections.abc.Mapping
+    collections.Iterable = collections.abc.Iterable
+    collections.Sequence = collections.abc.Sequence
+    collections.Callable = collections.abc.Callable
+    
 _reader = codecs.getreader('utf-8')
 _writer = codecs.getwriter('utf-8')
 

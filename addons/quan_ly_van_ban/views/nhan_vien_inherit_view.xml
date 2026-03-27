@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="nhan_vien_form_inherit_van_ban" model="ir.ui.view">
+        <field name="name">nhan.vien.form.inherit.van.ban</field>
+        <field name="model">nhan_vien</field>
+        <field name="inherit_id" ref="nhan_su.view_nhan_vien_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Văn bản phụ trách">
+                    <field name="van_ban_den_ids"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

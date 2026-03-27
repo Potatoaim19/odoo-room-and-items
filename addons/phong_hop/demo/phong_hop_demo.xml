@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Tạo 20 phòng họp mẫu -->
+        <record id="phong_01" model="phong_hop"><field name="name">Phòng họp 101</field><field name="suc_chua">10</field><field name="vi_tri">Tầng 1</field></record>
+        <record id="phong_02" model="phong_hop"><field name="name">Phòng họp 102</field><field name="suc_chua">10</field><field name="vi_tri">Tầng 1</field></record>
+        <record id="phong_03" model="phong_hop"><field name="name">Phòng hội thảo 201</field><field name="suc_chua">50</field><field name="vi_tri">Tầng 2</field></record>
+        <record id="phong_04" model="phong_hop"><field name="name">Phòng họp 202</field><field name="suc_chua">20</field><field name="vi_tri">Tầng 2</field></record>
+        <record id="phong_05" model="phong_hop"><field name="name">Phòng họp 203</field><field name="suc_chua">20</field><field name="vi_tri">Tầng 2</field></record>
+        <record id="phong_06" model="phong_hop"><field name="name">Phòng họp 301</field><field name="suc_chua">15</field><field name="vi_tri">Tầng 3</field></record>
+        <record id="phong_07" model="phong_hop"><field name="name">Phòng họp 302</field><field name="suc_chua">15</field><field name="vi_tri">Tầng 3</field></record>
+        <record id="phong_08" model="phong_hop"><field name="name">Phòng họp 303</field><field name="suc_chua">15</field><field name="vi_tri">Tầng 3</field></record>
+        <record id="phong_09" model="phong_hop"><field name="name">Phòng họp VIP</field><field name="suc_chua">8</field><field name="vi_tri">Tầng 5</field></record>
+        <record id="phong_10" model="phong_hop"><field name="name">Phòng họp 401</field><field name="suc_chua">30</field><field name="vi_tri">Tầng 4</field></record>
+        <record id="phong_11" model="phong_hop"><field name="name">Phòng họp 402</field><field name="suc_chua">30</field><field name="vi_tri">Tầng 4</field></record>
+        <record id="phong_12" model="phong_hop"><field name="name">Phòng họp 403</field><field name="suc_chua">30</field><field name="vi_tri">Tầng 4</field></record>
+        <record id="phong_13" model="phong_hop"><field name="name">Phòng Studio</field><field name="suc_chua">5</field><field name="vi_tri">Tầng 1</field></record>
+        <record id="phong_14" model="phong_hop"><field name="name">Phòng họp 501</field><field name="suc_chua">12</field><field name="vi_tri">Tầng 5</field></record>
+        <record id="phong_15" model="phong_hop"><field name="name">Phòng họp 502</field><field name="suc_chua">12</field><field name="vi_tri">Tầng 5</field></record>
+        <record id="phong_16" model="phong_hop"><field name="name">Phòng họp 503</field><field name="suc_chua">12</field><field name="vi_tri">Tầng 5</field></record>
+        <record id="phong_17" model="phong_hop"><field name="name">Phòng họp 601</field><field name="suc_chua">25</field><field name="vi_tri">Tầng 6</field></record>
+        <record id="phong_18" model="phong_hop"><field name="name">Phòng họp 602</field><field name="suc_chua">25</field><field name="vi_tri">Tầng 6</field></record>
+        <record id="phong_19" model="phong_hop"><field name="name">Phòng họp Lab</field><field name="suc_chua">40</field><field name="vi_tri">Tầng B1</field></record>
+        <record id="phong_20" model="phong_hop"><field name="name">Hội trường lớn</field><field name="suc_chua">200</field><field name="vi_tri">Tầng trệt</field></record>
+    </data>
+</odoo>

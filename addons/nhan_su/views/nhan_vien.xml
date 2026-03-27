@@ -2,55 +2,66 @@
 <odoo>
     <data>
         <record id="view_nhan_vien_form" model="ir.ui.view">
-            <field name="name">nhan_vien</field>
+            <field name="name">nhan_vien.form</field>
             <field name="model">nhan_vien</field>
             <field name="arch" type="xml">
                 <form>
+                    <header>
+                        <!-- Để trống, các module khác sẽ kế thừa và chèn nút vào đây -->
+                    </header>
                     <sheet>
-                        <div class="oe_read_only" style="font-size:25px">Nhân viên</div>
-                        <group col="4" string="Thông tin chung">
-                            <field name="ma_dinh_danh"/>
-                            <field name="ngay_sinh"/>
-                            <field name="que_quan"/>
-                            <field name="email"/>
+                        <div class="oe_button_box" name="button_box">
+                        </div>
+                        <div class="oe_title">
+                            <label for="ma_dinh_danh" string="Nhân viên:"/>
+                            <h1><field name="ma_dinh_danh" placeholder="Mã nhân viên..."/></h1>
+                        </div>
+
+                        <group string="Quản lý Lương &amp; Kỷ luật">
+                            <group>
+                                <field name="luong_co_ban" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                                <field name="so_lan_phat" decoration-danger="so_lan_phat > 0"/>
+                            </group>
+                            <group>
+                                <field name="phan_tram_phat" widget="progressbar"/>
+                                <field name="tien_phat_khau_tru" widget="monetary" decoration-danger="tien_phat_khau_tru > 0"/>
+                            </group>
                         </group>
+
+                        <group string="Thông tin cá nhân">
+                            <group>
+                                <field name="ngay_sinh"/>
+                                <field name="que_quan"/>
+                            </group>
+                            <group>
+                                <field name="email" widget="email"/>
+                                <field name="so_dien_thoai" widget="phone"/>
+                            </group>
+                        </group>
+                        <notebook>
+                        </notebook>
                     </sheet>
                 </form>
             </field>
         </record>
 
         <record id="view_nhan_vien_tree" model="ir.ui.view">
-            <field name="name">nhan_vien</field>
+            <field name="name">nhan_vien.tree</field>
             <field name="model">nhan_vien</field>
             <field name="arch" type="xml">
-                <tree>
+                <tree decoration-danger="so_lan_phat > 0">
                     <field name="ma_dinh_danh"/>
-                    <field name="ngay_sinh"/>
-                    <field name="que_quan"/>
                     <field name="email"/>
+                    <field name="so_lan_phat" string="Ticks"/>
+                    <field name="phan_tram_phat" string="Khấu trừ (%)"/>
                 </tree>
             </field>
         </record>
 
-        <record model="ir.ui.view" id="nhan_vien_search">
-            <field name="model">nhan_vien</field>
-            <field name="arch" type="xml">
-                <search>
-                    <field name="ma_dinh_danh"/>
-                    <field name="ngay_sinh"/>
-                    <field name="que_quan"/>
-                    <field name="email"/>
-                </search>
-            </field>
-        </record>
-
         <record id="action_nhan_vien" model="ir.actions.act_window">
-            <field name="name">Nhân viên</field>
+            <field name="name">Hồ sơ Nhân viên</field>
             <field name="res_model">nhan_vien</field>
             <field name="view_mode">tree,form</field>
-            <field name="search_view_id" ref = "nhan_vien_search"/>
         </record>
     </data>
 </odoo>
-        
-    
